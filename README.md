@@ -25,12 +25,12 @@ An interactive museum-grade web atlas, dataset, and scholar CLI cataloging **18 
 
 | Specimen | Era | Provenance | Chemistry | Historical Note |
 | :--- | :--- | :--- | :--- | :--- |
-| **Egyptian Blue** | c. 2200 BCE | Memphis, Nile Delta | $\text{CaCuSi}_4\text{O}_{10}$ | First human-made synthetic pigment |
-| **Han Purple** | c. 500 BCE | Qin & Han China | $\text{BaCuSi}_2\text{O}_6$ | Painted on the Terracotta Warriors |
-| **Orpiment (雌黄)** | c. 1400 BCE | Anatolia & Han China | $\text{As}_2\text{S}_3$ | Origin of the idiom *信口雌黄* |
-| **Ultramarine** | c. 550 CE | Badakhshan → Venice & Dunhuang | $(\text{Na},\text{Ca})_8(\text{AlSiO}_4)_6(\text{S},\text{SO}_4,\text{Cl})_2$ | Worth more per gram than gold florins |
-| **Raw Sienna** | c. 1350 CE | Siena, Tuscany | $\text{FeO(OH)}\cdot n\text{H}_2\text{O}$ | Translucent iron-rich earth for Renaissance glazes |
-| **Prussian Blue** | 1706 CE | Berlin → Dejima → Edo | $\text{Fe}_4[\text{Fe(CN)}_6]_3$ | Berlin accident that colored Hokusai's *Great Wave* |
+| **Egyptian Blue** | c. 2200 BCE | Memphis, Nile Delta | `CaCuSi₄O₁₀` | First human-made synthetic pigment |
+| **Han Purple** | c. 500 BCE | Qin & Han China | `BaCuSi₂O₆` | Painted on the Terracotta Warriors |
+| **Orpiment (雌黄)** | c. 1400 BCE | Anatolia & Han China | `As₂S₃` | Origin of the idiom *信口雌黄* |
+| **Ultramarine** | c. 550 CE | Badakhshan → Venice & Dunhuang | `(Na,Ca)₈(AlSiO₄)₆(S,SO₄,Cl)₂` | Worth more per gram than gold florins |
+| **Raw Sienna** | c. 1350 CE | Siena, Tuscany | `FeO(OH)·nH₂O` | Translucent iron-rich earth for Renaissance glazes |
+| **Prussian Blue** | 1706 CE | Berlin → Dejima → Edo | `Fe₄[Fe(CN)₆]₃` | Berlin accident that colored Hokusai's *Great Wave* |
 
 ---
 
